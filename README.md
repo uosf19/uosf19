@@ -23,10 +23,12 @@ I design and build complete applications on my own — front end, back end, and 
 
 **Front-End**
 <br>
+<img src="https://cdn.simpleicons.org/angular/C6C0B4" height="28" alt="Angular"> 
 <img src="https://cdn.simpleicons.org/react/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/typescript/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/nextdotjs/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/flutter/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/dart/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/electron/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/framer/C6C0B4" height="28">
 
 **Back-End & Data**
 <br>
+<img src="https://cdn.simpleicons.org/dotnet/C6C0B4" height="28" alt=".NET / C#"> <img src="https://cdn.simpleicons.org/postgresql/C6C0B4" height="28" alt="PostgreSQL"> 
 <img src="https://cdn.simpleicons.org/nodedotjs/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/express/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/socketdotio/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/supabase/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/firebase/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/googlecloud/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/sqlite/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/python/C6C0B4" height="28">
 
 **DevOps & Tooling**
@@ -40,6 +42,8 @@ I design and build complete applications on my own — front end, back end, and 
 ---
 
 ### *02 — Selected Work*
+
+- **The One — Universal ERP SaaS (in active development)** — Building a multi-tenant platform for restaurants and cafés. Current work includes a C#/.NET API, EF Core/PostgreSQL tenant isolation and scoped permissions, plus an Angular administration shell with Arabic/English and RTL/LTR support. The shell currently uses fixtures; API integration, Flutter POS, offline sync, sales and inventory workflows remain in development.
 
 - **Arena20** — Full-stack ERP & POS system with real-time multi-terminal sync and an offline-first data layer.
 - **GOATs** — Bilingual sports-facility booking app with staff QR check-in and a loyalty wallet.
@@ -60,7 +64,7 @@ More detail on each project is on the [portfolio site](https://uosf19.github.io)
 <img src="assets/portrait.jpg" width="150" style="border-radius:50%">
 </td>
 <td>
-Hello! My name is <b>Yussef</b>, and I'm a <b>Full-Stack Software Engineer</b> with a Computer Science background. I like taking a project from a blank page to something people actually use — the interface, the backend holding it together, and every small decision in between. I'm not tied to one stack; I pick up whatever a project calls for and get comfortable with it fast. Currently building across <b>React, TypeScript, Flutter, Node.js, and Supabase</b>, with a growing interest in bridging software with hardware through embedded systems.
+Hello! My name is <b>Yussef</b>, and I'm a <b>Full-Stack Software Engineer</b> with a Computer Science background. I like taking a project from a blank page to something people actually use — the interface, the backend holding it together, and every small decision in between. I'm not tied to one stack; I pick up whatever a project calls for and get comfortable with it fast. Currently developing <b>The One</b>, an ERP SaaS for restaurants and cafés, using <b>C#/.NET, Angular, and PostgreSQL</b>. My other project experience includes <b>React, TypeScript, Flutter, Node.js, and Supabase</b>, with a growing interest in bridging software with hardware through embedded systems.
 </td>
 </tr>
 </table>
