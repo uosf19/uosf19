@@ -45,23 +45,11 @@ I design and build complete applications on my own — front end, back end, and 
 
 #### The One — Universal ERP SaaS · In active development
 
-A connected ecosystem for restaurants and cafés, designed for hybrid deployment, multiple organizations and branches, shared business rules, and Arabic/English interfaces.
+- Developing an ERP SaaS product for restaurants and cafés, bringing web administration, mobile management and native point-of-sale applications into one product ecosystem.
+- Built initial backend and web administration foundations, with a focus on maintainability, user access management and Arabic/English interfaces.
+- Contributing across product planning, interface design, development, technical documentation and automated testing. Mobile and POS applications remain planned development work.
 
-| Component | Stack | Responsibility and current status |
-| --- | --- | --- |
-| Operations Web app | Angular, TypeScript, Material/CDK, RxJS | Online administration of branches, warehouses, catalog and memberships. The current read-only shell uses fixtures; live API integration is pending. |
-| Manager Mobile app | Flutter/Dart; planned MVVM/repositories, go_router and scoped provider | Online management for authorized staff on Android/iOS. Planned; separate from the enrolled POS profile. |
-| Native POS app | Flutter/Dart; planned shared Drift + encrypted native SQLite modules | Independent cashier operation on Windows/Android/iOS, including mobile without a Windows host. Local sales, printing and offline sync are planned, with device/hardware validation still ahead. |
-| Core API + worker | C#, ASP.NET Core/.NET, EF Core/Npgsql, PostgreSQL | Implemented foundation: identity sessions/CSRF, scoped read APIs, tenant RLS and real-PostgreSQL tests. Business processing, sync and transactional outbox processing are planned; the worker is currently a skeleton. |
-
-**How the stacks connect**
-
-- **Shared API boundary:** Angular uses HttpClient; Flutter clients use repositories/API adapters to call the .NET API. Versioned OpenAPI/JSON Schema contracts and compatibility fixtures define the boundary across TypeScript, Dart and C#. Clients access central data through the API; the API enforces permissions and tenant scope.
-- **Offline POS path (planned):** a native client commits a sale, payment, print intent and outbound command atomically to encrypted SQLite. It then pushes queued commands in retryable batches. Stable operation IDs and fingerprints support safe replay; cursor-based pulls refresh local data after notifications, reconnects, periodic checks or “Sync now.”
-- **Central processing (planned):** .NET applies authorized effects, records the outcome and commits an outbox event in one PostgreSQL transaction. The worker consumes durable events for projections and integration adapters. The web and mobile management profiles stay online.
-- **Reusable native modules (planned):** Flutter app heads share Dart POS/domain/storage/sync packages while keeping printer, scanner, cash drawer and OS adapters platform-specific.
-
-The current Angular shell and .NET foundation are separate development components. End-to-end API/UI integration, mobile/POS clients, sync, sales, inventory, hardware acceptance and production readiness are not yet complete. Source remains private.
+**Technologies:** C# / .NET, ASP.NET Core, Entity Framework Core, PostgreSQL, Angular, TypeScript; Flutter/Dart (planned clients).
 
 #### AI agent skills I authored
 
