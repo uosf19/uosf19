@@ -23,12 +23,12 @@ I design and build complete applications on my own — front end, back end, and 
 
 **Front-End**
 <br>
-<img src="https://cdn.simpleicons.org/angular/C6C0B4" height="28" alt="Angular"> 
+<img src="https://cdn.simpleicons.org/angular/C6C0B4" height="28" alt="Angular" title="Angular"> 
 <img src="https://cdn.simpleicons.org/react/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/typescript/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/nextdotjs/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/flutter/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/dart/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/electron/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/framer/C6C0B4" height="28">
 
 **Back-End & Data**
 <br>
-<img src="https://cdn.simpleicons.org/dotnet/C6C0B4" height="28" alt=".NET / C#"> <img src="https://cdn.simpleicons.org/postgresql/C6C0B4" height="28" alt="PostgreSQL"> 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/csharp/csharp-original.svg" height="28" alt="C#" title="C#"> <img src="https://cdn.simpleicons.org/dotnet/C6C0B4" height="28" alt=".NET" title=".NET"> <img src="https://cdn.simpleicons.org/postgresql/C6C0B4" height="28" alt="PostgreSQL" title="PostgreSQL"> 
 <img src="https://cdn.simpleicons.org/nodedotjs/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/express/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/socketdotio/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/supabase/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/firebase/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/googlecloud/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/sqlite/C6C0B4" height="28"> <img src="https://cdn.simpleicons.org/python/C6C0B4" height="28">
 
 **DevOps & Tooling**
@@ -43,7 +43,35 @@ I design and build complete applications on my own — front end, back end, and 
 
 ### *02 — Selected Work*
 
-- **The One — Universal ERP SaaS (in active development)** — Building a multi-tenant platform for restaurants and cafés. Current work includes a C#/.NET API, EF Core/PostgreSQL tenant isolation and scoped permissions, plus an Angular administration shell with Arabic/English and RTL/LTR support. The shell currently uses fixtures; API integration, Flutter POS, offline sync, sales and inventory workflows remain in development.
+#### The One — Universal ERP SaaS · In active development
+
+A connected ecosystem for restaurants and cafés, designed for hybrid deployment, multiple organizations and branches, shared business rules, and Arabic/English interfaces.
+
+| Component | Stack | Responsibility and current status |
+| --- | --- | --- |
+| Operations Web app | Angular, TypeScript, Material/CDK, RxJS | Online administration of branches, warehouses, catalog and memberships. The current read-only shell uses fixtures; live API integration is pending. |
+| Manager Mobile app | Flutter/Dart; planned MVVM/repositories, go_router and scoped provider | Online management for authorized staff on Android/iOS. Planned; separate from the enrolled POS profile. |
+| Native POS app | Flutter/Dart; planned shared Drift + encrypted native SQLite modules | Independent cashier operation on Windows/Android/iOS, including mobile without a Windows host. Local sales, printing and offline sync are planned, with device/hardware validation still ahead. |
+| Core API + worker | C#, ASP.NET Core/.NET, EF Core/Npgsql, PostgreSQL | Implemented foundation: identity sessions/CSRF, scoped read APIs, tenant RLS and real-PostgreSQL tests. Business processing, sync and transactional outbox processing are planned; the worker is currently a skeleton. |
+
+**How the stacks connect**
+
+- **Shared API boundary:** Angular uses HttpClient; Flutter clients use repositories/API adapters to call the .NET API. Versioned OpenAPI/JSON Schema contracts and compatibility fixtures define the boundary across TypeScript, Dart and C#. Clients access central data through the API; the API enforces permissions and tenant scope.
+- **Offline POS path (planned):** a native client commits a sale, payment, print intent and outbound command atomically to encrypted SQLite. It then pushes queued commands in retryable batches. Stable operation IDs and fingerprints support safe replay; cursor-based pulls refresh local data after notifications, reconnects, periodic checks or “Sync now.”
+- **Central processing (planned):** .NET applies authorized effects, records the outcome and commits an outbox event in one PostgreSQL transaction. The worker consumes durable events for projections and integration adapters. The web and mobile management profiles stay online.
+- **Reusable native modules (planned):** Flutter app heads share Dart POS/domain/storage/sync packages while keeping printer, scanner, cash drawer and OS adapters platform-specific.
+
+The current Angular shell and .NET foundation are separate development components. End-to-end API/UI integration, mobile/POS clients, sync, sales, inventory, hardware acceptance and production readiness are not yet complete. Source remains private.
+
+#### AI agent skills I authored
+
+- **[Enterprise System Design & Multi-Stack Architecture](https://github.com/uosf19/enterprise-system-design-skill)** — A reusable agent playbook for multi-tenant boundaries, offline POS/sync, transactional outbox, recovery, shared design systems and RTL/touch ergonomics. Includes attributed study notes drawing on 15 book references, architecture/sync/design checklists and production implementation guidance.
+- **[Code Craftsmanship & Modern Software Engineering](https://github.com/uosf19/code-craftsmanship-skill)** — A companion playbook for implementation, code review, modularity, defensive design, behavior-preserving refactoring and meaningful tests/TDD. Includes study notes informed by 10 books, C#/.NET, Dart/Flutter and Angular/TypeScript guidance, plus code-review/refactoring/testing checklists.
+
+Both are published as reusable `SKILL.md` packages with focused references and checklists. They complement each other: one defines architecture/protocol decisions; the other guides implementation and verification. Book-derived material is attributed and separated from original engineering synthesis.
+
+#### Other selected work
+
 
 - **Arena20** — Full-stack ERP & POS system with real-time multi-terminal sync and an offline-first data layer.
 - **GOATs** — Bilingual sports-facility booking app with staff QR check-in and a loyalty wallet.
