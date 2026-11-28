@@ -43,9 +43,9 @@ I design and build complete applications on my own — front end, back end, and 
 
 ### *02 — Selected Work*
 
-#### The One — Universal ERP SaaS · In active development
+#### The One — Universal ERP · In active development
 
-- Developing an ERP SaaS product for restaurants and cafés, bringing web administration, mobile management and native point-of-sale applications into one product ecosystem.
+- Developing an ERP product for restaurants and cafés, bringing web administration, mobile management and native point-of-sale applications into one product ecosystem.
 - Built initial backend and web administration foundations, with a focus on maintainability, user access management and Arabic/English interfaces.
 - Contributing across product planning, interface design, development, technical documentation and automated testing. Mobile and POS applications remain planned development work.
 
@@ -80,7 +80,7 @@ More detail on each project is on the [portfolio site](https://uosf19.github.io)
 <img src="assets/portrait.jpg" width="150" style="border-radius:50%">
 </td>
 <td>
-Hello! My name is <b>Yussef</b>, and I'm a <b>Full-Stack Software Engineer</b> with a Computer Science background. I like taking a project from a blank page to something people actually use — the interface, the backend holding it together, and every small decision in between. I'm not tied to one stack; I pick up whatever a project calls for and get comfortable with it fast. Currently developing <b>The One</b>, an ERP SaaS for restaurants and cafés, using <b>C#/.NET, Angular, and PostgreSQL</b>. My other project experience includes <b>React, TypeScript, Flutter, Node.js, and Supabase</b>, with a growing interest in bridging software with hardware through embedded systems.
+Hello! My name is <b>Yussef</b>, and I'm a <b>Full-Stack Software Engineer</b> with a Computer Science background. I like taking a project from a blank page to something people actually use — the interface, the backend holding it together, and every small decision in between. I'm not tied to one stack; I pick up whatever a project calls for and get comfortable with it fast. Currently developing <b>The One</b>, an ERP for restaurants and cafés, using <b>C#/.NET, Angular, and PostgreSQL</b>. My other project experience includes <b>React, TypeScript, Flutter, Node.js, and Supabase</b>, with a growing interest in bridging software with hardware through embedded systems.
 </td>
 </tr>
 </table>
